@@ -4,6 +4,7 @@ I build small, useful tools and write honest comparisons of AI and SaaS products
 
 - **Site:** [ToolPick — independent tool comparisons](https://aleksei-ship-it.github.io/toolpick-site/)
 - **Latest article:** [Best AI Tools for Bookkeepers in 2026](https://aleksei-ship-it.github.io/toolpick-site/articles/best-ai-tools-for-bookkeepers/)
+- **New article:** [Best AI Tools for Indie Hackers in 2026](https://aleksei-ship-it.github.io/toolpick-site/articles/best-ai-tools-for-indie-hackers/)
 - **Free tool:** [AI Stack ROI Calculator](https://aleksei-ship-it.github.io/toolpick-site/tools/ai-roi/) — client-side, no tracking
 - **Resources:** [Digital products](https://aleksei-ship-it.github.io/toolpick-site/products/)
 - **Source:** [github.com/Aleksei-ship-it/toolpick-site](https://github.com/Aleksei-ship-it/toolpick-site)
